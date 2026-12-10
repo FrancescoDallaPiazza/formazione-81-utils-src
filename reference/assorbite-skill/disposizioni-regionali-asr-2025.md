@@ -63,6 +63,13 @@ aspettano la lettura degli atti.
 3. **Le skill kitformasubito* dicono altro in due punti**: citano una «DGR 4499»
    lombarda che qui non c'e, e contano 17 Regioni senza atti invece di 16.
    Una delle due versioni e sbagliata; non si sa quale finche non si apre l'atto.
+   *Lombardia chiusa il 10/12/2026* (azione A-004 del Database, scheda S-019): la
+   DGR che attua la L.R. 4/2026 e la **XII/6661 del 03/08/2026**, adottata nella
+   seduta n. 184 (ordine del giorno sul BURL S.O. n. 32 del 05/08/2026), testo
+   letto sul sito della Regione; al 03/12/2026 non ancora pubblicata sul BURL.
+   La «DGR 4499» delle skill non e l'atto attuativo: non va citata. Che sia un
+   protocollo d'intesa del 03/06/2025 e un'osservazione del Database non
+   riverificata. Resta aperto il conteggio 16/17.
 4. **Le date qui sotto sono gia al 19 maggio 2025** (corretto il 27/09/2026 anche
    nella skill): vedi `../asr-2025-parte-vii.md`.
 
