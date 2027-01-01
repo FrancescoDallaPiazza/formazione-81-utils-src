@@ -41,6 +41,19 @@ DM 1/9/2021 (controlli antincendio) l'art. 6-bis: chi ha chiesto la
 qualifica di manutentore entro il 25/09/2026 puo continuare a lavorare fino
 all'esito, e comunque non oltre il 31/03/2027. Il motore non segue i manutentori.
 
+**Controllo del 1 gennaio 2027.** L'edizione dichiarata sul sito resta
+**ottobre 2026**: nessun nuovo coordinamento da scaricare. Normattiva pero
+mostra una nota nuova sull'art. 37: la **L. 27 novembre 2026 n. 228**
+("ColtivaItalia", G.U. n. 286 del 9/12/2026, 26G00246) inserisce all'art. 37 un
+comma **4-bis** sugli operai agricoli stagionali, in vigore dal **24 dicembre
+2026** — dopo l'ultima lettura (6 ottobre 2026) e dopo l'edizione in mano.
+Trascritto in `dlgs-81-2008-articoli-citati.md`. Nessun'altra nota con data
+posteriore al 6 ottobre 2026 e stata trovata sugli altri articoli della lista
+«Cosa si guarda» (controllo a campione su normattiva.it, articolo per
+articolo). Il DM 2 settembre 2021 art. 4 non e raggiungibile direttamente su
+normattiva.it; incrociato con fonti del settore (vigilfuoco.it), nessuna
+modifica risulta.
+
 **Il file non sta nel repo.** Sono 25 MB per edizione contro i 19 MB che oggi
 pesa tutto `.git`, e il sito chiede di linkare la pagina invece di ridistribuire
 il documento. Nel repo sta quello che si legge:
