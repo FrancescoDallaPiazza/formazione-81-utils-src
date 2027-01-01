@@ -205,6 +205,48 @@ guardare anche `rapporti_lavoro.data_assunzione`.
 Come lo applica l'Ispettorato, e quali prove dell'avvio accetta per tutti i settori:
 [`nota-inl-2377-2026-neoassunti.md`](nota-inl-2377-2026-neoassunti.md) (nota INL del 27/10/2026).
 
+## L. 228/2026 art. 26 — trenta giorni anche per gli stagionali agricoli
+
+Trovato il 1 gennaio 2027 (controllo mensile delle fonti, vedi
+`aggiornamento-fonti.md`). Comma **4-bis**, inserito nell'art. 37 dopo il comma 4
+dall'**art. 26 della L. 27 novembre 2026 n. 228** ("ColtivaItalia" — Misure di
+consolidamento e sviluppo del settore agricolo), G.U. n. 286 del 9 dicembre 2026
+(codice redazionale 26G00246). In vigore dal **24 dicembre 2026**. Titolo
+dell'art. 26: «Disposizioni concernenti il termine massimo per il completamento
+della formazione in materia di salute e sicurezza sul lavoro nei riguardi degli
+operai agricoli stagionali». Verificato sul testo dell'articolo pubblicato da
+normattiva.it (non tramite un riassunto): `/atto/caricaArticolo` per
+`art.codiceRedazionale=26G00246&art.idArticolo=26`, e la pagina dell'art. 37 del
+D.Lgs. 81/2008 nella versione vigente dal 24-12-2026.
+
+> 4-bis. Al fine di garantire la continuita produttiva delle imprese impegnate in
+> lavorazioni agricole a carattere stagionale, nelle imprese di cui all'articolo
+> 2135 del codice civile, la formazione e l'eventuale addestramento specifico di
+> cui al comma 4, relativi agli operai stagionali adibiti a lavorazioni
+> generiche e semplici, non richiedenti particolari requisiti professionali,
+> hanno inizio all'atto della costituzione del rapporto di lavoro ovvero
+> dell'inizio dell'utilizzazione, qualora si tratti di somministrazione di
+> lavoro, e sono completati entro trenta giorni dalla medesima data. Resta
+> fermo l'obbligo del datore di lavoro di adempiere, anteriormente all'inizio
+> della prestazione lavorativa, agli obblighi di informazione di cui
+> all'articolo 36. Per i rapporti di lavoro di durata inferiore a trenta
+> giorni, la formazione e l'eventuale addestramento sono completati entro un
+> termine proporzionato alla durata del rapporto e, comunque, prima del
+> compimento del 70 per cento delle giornate di effettiva prestazione
+> lavorativa previste dal contratto.
+
+Stessa struttura della deroga turistica qui sopra (D.L. 159/2025 art. 1-bis):
+avvio alla costituzione del rapporto, fine entro trenta giorni, proporzionale se
+il rapporto dura meno di trenta giorni. Cambia solo il perimetro: non l'ATECO
+sezione I, ma le imprese agricole ex art. 2135 c.c., e solo per gli stagionali
+adibiti a lavorazioni generiche e semplici (non per ogni operaio agricolo).
+
+Vale la stessa nota gia scritta sopra, e non per caso: **il motore non ha nessun
+termine legato alla data di assunzione**, ne per il turismo ne per
+l'agricoltura. Questa non e una seconda decisione aperta: e una seconda
+occorrenza della stessa. Due settori, due derogazioni di trenta giorni, la
+stessa `rapporti_lavoro.data_assunzione` che oggi il motore non guarda.
+
 ## Art. 16 — la delega di funzioni: cosa trasferisce, e cosa NON nomina
 
 Aperto l'11 settembre 2026 su una domanda precisa: **al datore di lavoro delegato
